@@ -1,0 +1,4 @@
+module SMB2 {
+    header "SMB2Listing.h"
+    export *
+}
